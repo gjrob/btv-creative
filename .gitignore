@@ -1,0 +1,15 @@
+node_modules/
+
+# ignore logs & secrets
+firebase-debug.log
+*.log
+.env
+.env.*
+.firebase/
+
+# ignore logs & secrets
+firebase-debug.log
+*.log
+.env
+.env.*
+.firebase/
