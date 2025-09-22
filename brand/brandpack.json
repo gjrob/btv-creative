@@ -1,0 +1,5 @@
+{
+  "logo": "/overlays/adkt-badge.svg",
+  "colors": { "primary": "#0ea5e9", "accent": "#ef4444", "bg": "#0b1220", "text": "#e5e7eb" },
+  "fonts": { "heading": "Poppins, system-ui, sans-serif", "body": "Inter, system-ui, sans-serif" }
+}

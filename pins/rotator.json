@@ -1,0 +1,19 @@
+{
+  "schedule": [
+    {
+      "id": "hendrick",
+      "image": "/overlays/sample-lowerthird.png",
+      "cta": {
+        "label": "View Used Inventory",
+        "url": "https://example.com/used?utm_source=btv&utm_medium=overlay&utm_campaign=hendrick"
+      },
+      "frequency": "every-90s"
+    },
+    {
+      "id": "tmobile",
+      "image": "/overlays/sample-lowerthird.png",
+      "cta": { "label": "Upgrade Today", "url": "https://t-mobile.com/?utm_source=btv&utm_medium=overlay" },
+      "frequency": "every-90s"
+    }
+  ]
+}

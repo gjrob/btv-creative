@@ -1,0 +1,12 @@
+name: Validate Creative Manifests
+on: [pull_request, push]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i -g ajv-cli@5
+      - run: |
+          ajv validate -s schemas/live.layout.schema.json -d layout/live.layout.json
+          ajv validate -s schemas/brandpack.schema.json   -d brand/brandpack.json
+          ajv validate -s schemas/rotator.schema.json     -d pins/rotator.json

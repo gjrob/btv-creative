@@ -1,0 +1,13 @@
+{
+  "title": "BlueTubeTV • Wilmington Live",
+  "streams": [
+    { "id": "MAIN", "hls": "https://YOUR_CDN/hls/main.m3u8", "muted": false, "primary": true },
+    { "id": "A",    "hls": "https://YOUR_CDN/hls/a.m3u8",    "muted": true },
+    { "id": "B",    "hls": "https://YOUR_CDN/hls/b.m3u8",    "muted": true }
+  ],
+  "layout": { "mode": "split-2", "showChat": false },
+  "overlay": { "top": "/overlays/adkt-drip-top.svg", "badge": "/overlays/adkt-badge.svg" },
+  "pins": { "rotator": "/pins/rotator.json", "position": "lower-third-right" },
+  "brandpack": "/brand/brandpack.json",
+  "updatedAt": "2025-09-21T22:00:00Z"
+}
